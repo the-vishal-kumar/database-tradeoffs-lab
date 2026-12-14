@@ -160,7 +160,7 @@ services:
 
   # Runs the demos without Go installed: `make isolation`.
   go:
-    image: golang:1.27.4-bookworm
+    image: golang:1.27.5-bookworm
     profiles: ["tools"]
     working_dir: /src
     mem_limit: 4g   # govulncheck (make lint) needs about 3 GB for this module graph

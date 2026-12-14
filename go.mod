@@ -2,6 +2,8 @@ module github.com/the-vishal-kumar/database-tradeoffs-lab
 
 go 1.27
 
+toolchain go1.27.5
+
 require (
 	github.com/aws/aws-sdk-go-v2 v1.47.8
 	github.com/aws/aws-sdk-go-v2/credentials v1.20.17
