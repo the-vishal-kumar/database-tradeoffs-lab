@@ -95,3 +95,7 @@ cmd/pgdyn/, internal/pgdyn/  the Postgres-vs-DynamoDB demo and its test (needs D
 ## Licence
 
 MIT
+
+## About
+
+Created and maintained by [Vishal Kumar](https://thevishalkumar.com). I write about engineering at [funGyaan](https://fungyaan.com).
